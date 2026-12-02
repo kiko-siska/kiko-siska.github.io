@@ -1,18 +1,18 @@
 # Kristián Šiška: portfolio
 
-Personal portfolio site in **three design versions** that share one bilingual (EN/SK) content layer. The site is a static Next.js export, built to be hosted on GitHub Pages.
+Personal portfolio site in **three design versions** (v1 was dropped) that share one bilingual (EN/SK) content layer. The site is a static Next.js export, built to be hosted on GitHub Pages.
 
 | Route | Version | Idea |
 |---|---|---|
-| `/` | Chooser | Pick one of the three versions |
-| `/v1/` | **Monograph** | A printed long-read: warm paper, Fraunces serif, projects as numbered chapters, a running head and footnotes |
+| `/` | Chooser | Pick a version |
 | `/v2/` | **Signal Chain** | A mixing desk: channel strips, faders and meters driven by scroll, the Ticker pipeline as a signal-flow diagram |
 | `/v3/` | **On Air** | A news broadcast package: a crawl ticker, lower thirds, a story rundown and a video wall of client sites |
+| `/v4/` | **Bring-up** | A white circuit board in 3D (React Three Fiber): projects are chips, scrolling flies the camera across it and the sections below read as its datasheet |
 
 ## Stack
 - **Framework:** Next.js 16 (App Router, `output: "export"`), React 19, TypeScript.
 - **Styling:** Tailwind CSS 4, plus one prefixed stylesheet per version.
-- **Motion:** GSAP 3 (ScrollTrigger, SplitText) via `@gsap/react`, and Lenis in v1.
+- **Motion and 3D:** GSAP 3 (ScrollTrigger, ScrambleText) via `@gsap/react`, plus three.js with @react-three/fiber and drei in v4.
 - **Tests and tooling:** Vitest for content and logic tests, Playwright for screenshots, sharp for images.
 
 ## Run
@@ -38,7 +38,7 @@ Small design-specific labels, such as "CH 01" or "Fact box", live in `app/vN/lab
 ```
 app/
   layout.tsx, page.tsx   root layout and LangProvider; the chooser
-  v1/ v2/ v3/            one self-contained folder per version (layout with fonts, page, motion, CSS)
+  v2/ v3/ v4/            one self-contained folder per version (layout with fonts, page, motion, CSS)
 content/                 en.ts, sk.ts, types.ts: the single source of truth
 lib/                     asset() basePath helper, language context (localStorage "ks-lang")
 components/LangToggle.tsx
@@ -55,5 +55,5 @@ docs/                    design spec and implementation plan
 ## Credits
 - Portrait: Viva Photography.
 - Component references adapted (not copied verbatim):
-  - Magic UI: `animated-beam` in v2, `scroll-progress`, `text-reveal`, `marquee` and `number-ticker`.
-  - 21st.dev: "Industrial Switch" (#24092) in v2, "Text Reveal Block" (#19260) in v3, and mask reveal ideas (#19257, #39591) in v1.
+  - **Magic UI:** `animated-beam` (v2 and v4), `marquee` and `number-ticker` (v3), `hyper-text`, `pointer` and `terminal` (v4).
+  - **21st.dev:** "Industrial Switch" (#24092) in v2, "Text Reveal Block" (#19260) in v3, and in v4 Magnetic Button (#26725), Crosshair Scope Cursor (#46019) and Circuit Board (#18245), used as references.

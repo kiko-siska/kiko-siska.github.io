@@ -7,7 +7,7 @@ mkdirSync(out, { recursive: true });
 const sites = {
   "srss-web": "https://studentskaradass.eu",
   "srss-platform": "https://platforma.studentskaradass.eu", // landing/login only, no member data
-  alphaelectrical: "https://alphaelectrical.sk",
+  alphaelectrical: "https://kiko-siska.github.io/alphaelectrical-navrhy/variants/2/",
   jarofotos: "https://jarofotos.sk",
   stvorkolka: "https://kiko-siska.github.io/stvorkolka-senec/",
   aquarea: "https://kiko-siska.github.io/aquarea-redesign/variants/11/",

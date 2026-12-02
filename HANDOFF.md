@@ -1,5 +1,13 @@
 # Handoff, 2 December 2026
 
+## Update (later the same day)
+- **v1 Monograph removed.** Kristián felt it looked like every other Claude-built site. He loves v2 and v3.
+- **v4 Bring-up added.** It was built to be braver: a 3D white circuit board (three.js, @react-three/fiber, drei) with a probe cursor, a component reel and datasheet sections. Phones, browsers without WebGL and reduced-motion settings get a 2D board instead.
+- **Link changes:**
+  - Aquarea now links to `aquarea-redesign/variants/11/`.
+  - Alpha Electrical now links to `alphaelectrical-navrhy/variants/2/`.
+  - The screenshots for both were retaken. The Alpha Electrical screenshot shows a "TODO: AI-generated image" note that comes from that page itself.
+
 ## State
 - All three versions are built, merged into `main` and pass these checks:
   - `npm test`: 9 tests.
