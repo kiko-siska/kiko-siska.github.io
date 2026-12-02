@@ -299,7 +299,7 @@ export const en: Content = {
       role: "Design, build",
       stack: ["Astro", "Tailwind", "GSAP", "axe-core"],
       highlights: ["Every text block traced back to its source", "Screenshots tested at phone and desktop widths"],
-      links: [{ label: "Concept preview", href: "https://kiko-siska.github.io/aquarea-redesign/" }],
+      links: [{ label: "Concept preview", href: "https://kiko-siska.github.io/aquarea-redesign/variants/11/" }],
       image: "/assets/work/aquarea.webp",
       status: "Concept",
     },

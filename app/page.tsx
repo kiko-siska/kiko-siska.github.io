@@ -5,14 +5,14 @@ import { LangToggle } from "@/components/LangToggle";
 
 const versions = {
   en: [
-    { href: "/v1/", n: "01", name: "Monograph", line: "Warm paper, serif type, projects as chapters. Calm and credible." },
     { href: "/v2/", n: "02", name: "Signal Chain", line: "A dark mixing console. Channel strips, faders and meters." },
     { href: "/v3/", n: "03", name: "On Air", line: "A newsroom broadcast. Ticker, lower thirds, hard grid." },
+    { href: "/v4/", n: "04", name: "Bring-up", line: "A circuit board in 3D. Fly across it; every project is a chip." },
   ],
   sk: [
-    { href: "/v1/", n: "01", name: "Monograph", line: "Teplý papier, pätkové písmo, projekty ako kapitoly. Pokojné a dôveryhodné." },
     { href: "/v2/", n: "02", name: "Signal Chain", line: "Tmavý mixážny pult. Kanály, fadery a meradlá." },
     { href: "/v3/", n: "03", name: "On Air", line: "Spravodajské vysielanie. Ticker, titulky, pevná mriežka." },
+    { href: "/v4/", n: "04", name: "Bring-up", line: "Doska plošných spojov v 3D. Preleť ňou, každý projekt je čip." },
   ],
 };
 
@@ -25,7 +25,7 @@ export default function Chooser() {
         <LangToggle className="text-sm tracking-wide cursor-pointer" />
       </div>
       <h1 className="mt-14 max-w-3xl text-4xl md:text-6xl leading-[1.02] tracking-tight">
-        {lang === "en" ? "Three versions of one portfolio. Pick the one that feels like you." : "Tri verzie jedného portfólia. Vyber tú, ktorá ti sedí."}
+        {lang === "en" ? "Versions of one portfolio. Pick the one that feels like you." : "Verzie jedného portfólia. Vyber tú, ktorá ti sedí."}
       </h1>
       <ol className="mt-16 border-t border-[#141414]">
         {versions[lang].map((v) => (

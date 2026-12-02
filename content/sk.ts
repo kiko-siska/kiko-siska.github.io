@@ -291,7 +291,7 @@ export const sk: Content = {
       role: "Dizajn, vývoj",
       stack: ["Astro", "Tailwind", "GSAP", "axe-core"],
       highlights: ["Každý text dohľadateľný k pôvodnému zdroju", "Testované na šírke mobilu aj desktopu"],
-      links: [{ label: "Ukážka konceptu", href: "https://kiko-siska.github.io/aquarea-redesign/" }],
+      links: [{ label: "Ukážka konceptu", href: "https://kiko-siska.github.io/aquarea-redesign/variants/11/" }],
       image: "/assets/work/aquarea.webp",
       status: "Koncept",
     },

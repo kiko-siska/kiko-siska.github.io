@@ -10,7 +10,7 @@ const sites = {
   alphaelectrical: "https://alphaelectrical.sk",
   jarofotos: "https://jarofotos.sk",
   stvorkolka: "https://kiko-siska.github.io/stvorkolka-senec/",
-  aquarea: "https://kiko-siska.github.io/aquarea-redesign/",
+  aquarea: "https://kiko-siska.github.io/aquarea-redesign/variants/11/",
   clothdyer: "https://clothdyer.alphaelectrical.sk",
 };
 const browser = await chromium.launch();
