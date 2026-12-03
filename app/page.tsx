@@ -8,11 +8,15 @@ const versions = {
     { href: "/v2/", n: "02", name: "Signal Chain", line: "A dark mixing console. Channel strips, faders and meters." },
     { href: "/v3/", n: "03", name: "On Air", line: "A newsroom broadcast. Ticker, lower thirds, hard grid." },
     { href: "/v4/", n: "04", name: "Bring-up", line: "A circuit board in 3D. Fly across it; every project is a chip." },
+    { href: "/v5/", n: "05", name: "Channel Guide", line: "A TV programme guide on one screen. Switch channels, no scrolling." },
+    { href: "/v6/", n: "06", name: "Patch Bay", line: "Everything on one panel. Open any module, or search with ⌘K." },
   ],
   sk: [
     { href: "/v2/", n: "02", name: "Signal Chain", line: "Tmavý mixážny pult. Kanály, fadery a meradlá." },
     { href: "/v3/", n: "03", name: "On Air", line: "Spravodajské vysielanie. Ticker, titulky, pevná mriežka." },
     { href: "/v4/", n: "04", name: "Bring-up", line: "Doska plošných spojov v 3D. Preleť ňou, každý projekt je čip." },
+    { href: "/v5/", n: "05", name: "Channel Guide", line: "TV program na jednej obrazovke. Prepínaj kanály, bez scrollovania." },
+    { href: "/v6/", n: "06", name: "Patch Bay", line: "Všetko na jednom paneli. Otvor ľubovoľný modul alebo hľadaj cez ⌘K." },
   ],
 };
 
