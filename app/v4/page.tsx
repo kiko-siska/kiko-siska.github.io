@@ -280,7 +280,7 @@ function Work({ t, L }: { t: Content; L: Labels }) {
   const builds = t.projects.filter((p) => p.group === "build");
   return (
     <section className={s.section} data-net="2" id="work" aria-labelledby="work-title" data-reel>
-      <SecHead refDes="U2-U9" sub={L.reel} id="work-title" title={t.ui.selectedWork} />
+      <SecHead refDes="U2-U11" sub={L.reel} id="work-title" title={t.ui.selectedWork} />
       <div className={s.reelView} data-reel-view tabIndex={0} role="region" aria-labelledby="work-title">
         <ol className={s.reelTrack} data-track>
           {builds.map((p) => {
