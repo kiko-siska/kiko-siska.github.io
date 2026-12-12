@@ -10,6 +10,7 @@ const versions = {
     { href: "/v4/", n: "04", name: "Bring-up", line: "A circuit board in 3D. Fly across it; every project is a chip." },
     { href: "/v5/", n: "05", name: "Channel Guide", line: "A TV programme guide on one screen. Switch channels, no scrolling." },
     { href: "/v6/", n: "06", name: "Patch Bay", line: "Everything on one panel. Open any module, or search with ⌘K." },
+    { href: "/v7/", n: "07", name: "Line Map", line: "Your work as a transit map. Every discipline is a line; they all meet at ŠRSŠ." },
   ],
   sk: [
     { href: "/v2/", n: "02", name: "Signal Chain", line: "Tmavý mixážny pult. Kanály, fadery a meradlá." },
@@ -17,6 +18,7 @@ const versions = {
     { href: "/v4/", n: "04", name: "Bring-up", line: "Doska plošných spojov v 3D. Preleť ňou, každý projekt je čip." },
     { href: "/v5/", n: "05", name: "Channel Guide", line: "TV program na jednej obrazovke. Prepínaj kanály, bez scrollovania." },
     { href: "/v6/", n: "06", name: "Patch Bay", line: "Všetko na jednom paneli. Otvor ľubovoľný modul alebo hľadaj cez ⌘K." },
+    { href: "/v7/", n: "07", name: "Line Map", line: "Tvoja práca ako mapa liniek. Každý odbor je linka a všetky sa stretajú pri ŠRSŠ." },
   ],
 };
 
