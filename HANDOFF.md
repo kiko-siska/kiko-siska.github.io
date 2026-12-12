@@ -1,4 +1,26 @@
-# Handoff, 2 December 2026
+# Handoff, 12 December 2026
+
+## State
+- **Live** at https://kiko-siska.github.io (GitHub Pages, deploys on every push to `main`).
+- **Homepage `/` is the Channel Guide (v5).** `app/page.tsx` renders the v5 page inside the v5 layout and is the only indexable page.
+- **Other versions are hidden, not deleted.** The chooser lives at `/versions/` and nothing on the homepage links to it. v2 to v7 still work at their paths, link back to `/versions/`, and are `noindex` (so is `/v5/`).
+- **v7 "Line Map"** added: a transit-map version (disciplines are lines, projects are stations). Geometry in `app/v7/network.ts`, tests in `tests/v7-network.test.ts`.
+- **Content** updated in `content/en.ts` and `content/sk.ts`: new projects (WhatsApp bot, Titulkár, BAG ID, church bell controller), updates to Ticker, AutoškolaGO (live), RoboCup, homelab, ŠRSŠ and Alpha Electrical (links the live site). Build projects reordered (AutoškolaGO up, Clothdyer and AstroPage down).
+- **Ticker:** performance and cost figures were removed at the owner's request. Don't add them back without the team's OK.
+- **Checks passing:** `npm test` (15 tests), `npm run build`, and the `/x` base-path build.
+
+## Open
+1. **Clothdyer image.** The replacement image hasn't arrived yet. When it does, save it as a 1440×900 WebP to `public/assets/work/clothdyer.webp`, which the content already references.
+2. **RoboCup** uses a KiCad render until there's a photo of the real board.
+3. **v7 polish:**
+   - The lower-right part of the map is empty.
+   - The trains are subtle.
+   - The bottom sheet hasn't been tested on a real iPhone.
+4. **Hiding versions completely.** `/versions/` is unlisted, not secret. To remove the other versions, delete their folders and the chooser.
+
+---
+
+# Earlier: Handoff, 2 December 2026
 
 ## Update (later the same day)
 - **v1 Monograph removed.** Kristián felt it looked like every other Claude-built site. He loves v2 and v3.
