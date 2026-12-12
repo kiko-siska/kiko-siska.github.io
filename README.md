@@ -4,7 +4,8 @@ Personal portfolio site in **three design versions** (v1 was dropped) that share
 
 | Route | Version | Idea |
 |---|---|---|
-| `/` | Chooser | Pick a version |
+| `/` | **Channel Guide (public homepage)** | Same page as `/v5/`, indexable. The other versions are unlisted and `noindex` |
+| `/versions/` | Chooser (hidden) | Not linked from the homepage |
 | `/v2/` | **Signal Chain** | A mixing desk: channel strips, faders and meters driven by scroll, the Ticker pipeline as a signal-flow diagram |
 | `/v3/` | **On Air** | A news broadcast package: a crawl ticker, lower thirds, a story rundown and a video wall of client sites |
 | `/v4/` | **Bring-up** | A white circuit board in 3D (React Three Fiber): projects are chips, scrolling flies the camera across it and the sections below read as its datasheet |
