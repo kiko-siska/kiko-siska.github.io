@@ -9,6 +9,7 @@ const body = Schibsted_Grotesk({ subsets: ["latin", "latin-ext"], variable: "--v
 const mono = Spline_Sans_Mono({ subsets: ["latin", "latin-ext"], variable: "--v5-mono", display: "swap" });
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: false },
   title: `${en.meta.title} (Channel Guide)`,
   description: en.meta.description,
 };

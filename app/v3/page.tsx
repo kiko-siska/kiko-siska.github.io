@@ -420,7 +420,7 @@ export default function OnAir() {
       <footer className={s.footer}>
         <p>{t.hero.name}</p>
         <p>{t.ui.photoCredit}</p>
-        <Link href="/">{t.ui.backToChooser}</Link>
+        <Link href="/versions/">{t.ui.backToChooser}</Link>
       </footer>
 
       <Crawl items={t.hero.headlines} L={L} />

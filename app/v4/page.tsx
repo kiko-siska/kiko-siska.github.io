@@ -616,7 +616,7 @@ export default function BringUp() {
         </nav>
         <div className={s.topRight}>
           <LangToggle className={s.lang} />
-          <Link href="/" className={s.back}>
+          <Link href="/versions/" className={s.back}>
             {t.ui.backToChooser}
           </Link>
         </div>
@@ -642,7 +642,7 @@ export default function BringUp() {
       <footer className={s.foot}>
         <p className={s.mono}>KŠ-01 / REV 2026.12</p>
         <p>{t.hero.name}</p>
-        <Link href="/" className={s.back}>
+        <Link href="/versions/" className={s.back}>
           {t.ui.backToChooser}
         </Link>
       </footer>

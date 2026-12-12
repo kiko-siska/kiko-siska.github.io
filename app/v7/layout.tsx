@@ -9,6 +9,7 @@ const body = Barlow({ subsets: ["latin", "latin-ext"], weight: ["400", "500", "6
 const sign = Barlow_Condensed({ subsets: ["latin", "latin-ext"], weight: ["500", "600", "700"], variable: "--v7-sign-face", display: "swap" });
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: false },
   title: `${en.meta.title} (Line Map)`,
   description: en.meta.description,
 };

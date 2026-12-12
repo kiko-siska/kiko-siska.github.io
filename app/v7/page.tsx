@@ -29,7 +29,7 @@ export default function V7Page() {
     <div className="v7-page" ref={root}>
       <a className="v7-skip" href="#about">{L.skip}</a>
       <header className="v7-top">
-        <Link href="/" className="v7-back">{t.ui.backToChooser}</Link>
+        <Link href="/versions/" className="v7-back">{t.ui.backToChooser}</Link>
         <nav className="v7-nav" aria-label="Sections">
           <a href="#map">{t.ui.nav.work}</a>
           <a href="#about">{t.ui.nav.about}</a>

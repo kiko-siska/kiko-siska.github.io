@@ -22,6 +22,7 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: false },
   title: "On Air | Kristián Šiška",
 };
 

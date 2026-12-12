@@ -14,7 +14,6 @@
  *   shown at once underneath, so content never waits on the animation.
  */
 import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from "react";
-import Link from "next/link";
 import { motion } from "motion/react";
 import { useLang } from "@/lib/lang";
 import { LangToggle } from "@/components/LangToggle";
@@ -278,9 +277,6 @@ export default function ChannelGuide() {
           <span className={s.brandGuide}>{L.guide}</span>
         </p>
         <div className={s.topRight}>
-          <Link href="/" className={s.chooser}>
-            {t.ui.backToChooser}
-          </Link>
           <LangToggle className={s.lang} />
           <a
             href="#contact"

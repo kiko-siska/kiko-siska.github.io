@@ -1,6 +1,5 @@
 "use client";
 import { useEffect, useRef, useState, type KeyboardEvent } from "react";
-import Link from "next/link";
 import { useLang } from "@/lib/lang";
 import { asset } from "@/lib/asset";
 import { en } from "@/content/en";
@@ -488,9 +487,6 @@ export function ContactPanel() {
         </div>
         <p className={s.small}>
           {t.contact.location}. {t.hero.availability}
-        </p>
-        <p className={s.small}>
-          <Link href="/">{t.ui.backToChooser}</Link>
         </p>
       </div>
     </div>

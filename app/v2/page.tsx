@@ -94,7 +94,7 @@ export default function SignalChain() {
       {/* Meter bridge */}
       <header className={s.bridge}>
         <div className={s.bridgeInner}>
-          <Link href="/" className={s.backLink}>
+          <Link href="/versions/" className={s.backLink}>
             <span aria-hidden="true" className={s.backArrow} />
             {t.ui.backToChooser}
           </Link>
@@ -515,7 +515,7 @@ export default function SignalChain() {
       </main>
 
       <footer className={s.footer}>
-        <Link href="/" className={s.backLink}>
+        <Link href="/versions/" className={s.backLink}>
           <span aria-hidden="true" className={s.backArrow} />
           {t.ui.backToChooser}
         </Link>

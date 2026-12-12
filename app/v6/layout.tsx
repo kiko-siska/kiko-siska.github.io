@@ -10,6 +10,7 @@ const sans = Archivo({ subsets: ["latin", "latin-ext"], axes: ["wdth"], variable
 const mono = IBM_Plex_Mono({ subsets: ["latin", "latin-ext"], weight: ["400", "500", "600"], variable: "--v6-mono", display: "swap" });
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: false },
   title: `${en.meta.title} (Patch Bay)`,
   description: en.meta.description,
 };

@@ -10,6 +10,7 @@ const mono = Martian_Mono({ subsets: ["latin", "latin-ext"], variable: "--v2-mon
 const marker = Sedgwick_Ave({ subsets: ["latin", "latin-ext"], weight: "400", variable: "--v2-marker", display: "swap" });
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: false },
   title: `${en.meta.title} (Signal Chain)`,
   description: en.meta.description,
 };

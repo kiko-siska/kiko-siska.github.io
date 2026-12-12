@@ -82,7 +82,7 @@ export default function PatchBay() {
       </a>
 
       <header className={s.bar}>
-        <Link href="/" className={s.brand}>
+        <Link href="/versions/" className={s.brand}>
           <span className={s.brandMark} aria-hidden="true">KS</span>
           <span className={s.brandText}>{t.ui.backToChooser}</span>
         </Link>

@@ -16,6 +16,7 @@ const mono = Martian_Mono({
 });
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: false },
   title: "Bring-up | Kristián Šiška",
 };
 

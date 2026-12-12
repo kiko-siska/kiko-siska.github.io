@@ -64,7 +64,7 @@ export function TopBar({ L }: { L: Labels }) {
       </nav>
       <div className={s.topRight}>
         <LangToggle className={s.lang} />
-        <Link href="/" className={s.back}>
+        <Link href="/versions/" className={s.back}>
           {t.ui.backToChooser}
         </Link>
       </div>
