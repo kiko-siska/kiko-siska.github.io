@@ -301,7 +301,7 @@ export const sk: Content = {
       role: "Dizajn, vývoj, hosting",
       stack: ["Astro", "GSAP", "Tailwind"],
       highlights: ["Najprv pre mobil, v slovenčine", "Nasadzuje sa automaticky na môj server"],
-      links: [{ label: "Ukážka návrhu", href: "https://kiko-siska.github.io/alphaelectrical-navrhy/variants/2/" }],
+      links: [{ label: "alphaelectrical.sk", href: "https://alphaelectrical.sk" }],
       image: "/assets/work/alphaelectrical.webp",
       status: "V prevádzke",
     },

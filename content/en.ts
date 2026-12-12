@@ -306,7 +306,7 @@ export const en: Content = {
       role: "Design, build, hosting",
       stack: ["Astro", "GSAP", "Tailwind"],
       highlights: ["Mobile-first, in Slovak", "Deploys automatically to my server"],
-      links: [{ label: "Design preview", href: "https://kiko-siska.github.io/alphaelectrical-navrhy/variants/2/" }],
+      links: [{ label: "alphaelectrical.sk", href: "https://alphaelectrical.sk" }],
       image: "/assets/work/alphaelectrical.webp",
       status: "Live",
     },
