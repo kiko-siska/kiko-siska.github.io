@@ -25,15 +25,15 @@ const J1: [number, number] = [12, 40];
 export const CHIPS: Chip[] = [
   { id: "srss", ref: "U1", mark: "ŠRSŠ", x: 100, y: 58, w: 26, h: 26, pkg: "qfp", net: [J1, [30, 40], [30, 58], [87, 58]] },
   { id: "ticker", ref: "U2", mark: "TICKER :24", x: 118, y: 22, w: 18, h: 18, pkg: "qfn", net: [J1, [24, 40], [24, 36], [84, 36], [84, 22], [109, 22]] },
+  { id: "autoskolago", ref: "U8", mark: "AUTOŠKOLAGO", x: 60, y: 48, w: 15, h: 10, pkg: "tssop", net: [J1, [26, 40], [26, 48], [52.5, 48]] },
   { id: "whatsapp-bot", ref: "U10", mark: "WA-BOT", x: 140, y: 37, w: 15, h: 9, pkg: "tssop", net: [J1, [24, 40], [24, 36], [120, 36], [120, 37], [132.5, 37]] },
-  { id: "clothdyer", ref: "U3", mark: "CLOTHDYER", x: 150, y: 58, w: 15, h: 10, pkg: "soic", net: [J1, [30, 40], [30, 76], [136, 76], [136, 58], [142.5, 58]] },
-  { id: "profesia-mcp", ref: "U4", mark: "PROFESIA-MCP", x: 40, y: 20, w: 17, h: 8, pkg: "tssop", net: [J1, [18, 40], [18, 20], [31.5, 20]] },
   { id: "mixer-controller", ref: "U5", mark: "MIX-CTRL", x: 130, y: 92, w: 20, h: 12, pkg: "soic", net: [J1, [30, 40], [30, 76], [112, 76], [112, 92], [120, 92]] },
   { id: "robocup", ref: "U6", mark: "ROBOCUP", x: 165, y: 92, w: 12, h: 12, pkg: "qfn", net: [J1, [30, 40], [30, 76], [150, 76], [150, 92], [159, 92]] },
-  { id: "astropage", ref: "U7", mark: "ASTROPAGE", x: 70, y: 18, w: 14, h: 14, pkg: "qfp", net: [J1, [22, 40], [22, 32], [58, 32], [58, 18], [63, 18]] },
-  { id: "autoskolago", ref: "U8", mark: "AUTOŠKOLAGO", x: 60, y: 48, w: 15, h: 10, pkg: "tssop", net: [J1, [26, 40], [26, 48], [52.5, 48]] },
-  { id: "bellsystem", ref: "U11", mark: "BELL-CTRL", x: 48, y: 64, w: 16, h: 10, pkg: "soic", net: [J1, [30, 40], [30, 64], [40, 64]] },
+  { id: "profesia-mcp", ref: "U4", mark: "PROFESIA-MCP", x: 40, y: 20, w: 17, h: 8, pkg: "tssop", net: [J1, [18, 40], [18, 20], [31.5, 20]] },
   { id: "homelab", ref: "U9", mark: "HOMELAB", x: 160, y: 22, w: 16, h: 12, pkg: "qfn", net: [J1, [24, 40], [24, 36], [84, 36], [84, 8], [140, 8], [140, 22], [152, 22]] },
+  { id: "clothdyer", ref: "U3", mark: "CLOTHDYER", x: 150, y: 58, w: 15, h: 10, pkg: "soic", net: [J1, [30, 40], [30, 76], [136, 76], [136, 58], [142.5, 58]] },
+  { id: "astropage", ref: "U7", mark: "ASTROPAGE", x: 70, y: 18, w: 14, h: 14, pkg: "qfp", net: [J1, [22, 40], [22, 32], [58, 32], [58, 18], [63, 18]] },
+  { id: "bellsystem", ref: "U11", mark: "BELL-CTRL", x: 48, y: 64, w: 16, h: 10, pkg: "soic", net: [J1, [30, 40], [30, 64], [40, 64]] },
 ];
 
 /** The camera module carrying the portrait. */
