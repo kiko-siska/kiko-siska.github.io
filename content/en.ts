@@ -208,6 +208,7 @@ export const en: Content = {
       stack: ["KiCad", "C++", "Python", "PCB design"],
       highlights: ["Circuit board, firmware and control protocol designed from scratch", "Built for the live-sound work I do myself"],
       links: [],
+      image: "/assets/work/mixer-controller.webp",
     },
     {
       id: "robocup",

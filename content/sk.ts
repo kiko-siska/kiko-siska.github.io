@@ -203,6 +203,7 @@ export const sk: Content = {
       stack: ["KiCad", "C++", "Python", "návrh DPS"],
       highlights: ["Doska, firmvér aj komunikačný protokol navrhnuté od nuly", "Vznikol pre živý zvuk, ktorý sám robím"],
       links: [],
+      image: "/assets/work/mixer-controller.webp",
     },
     {
       id: "robocup",
