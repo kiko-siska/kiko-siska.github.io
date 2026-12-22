@@ -1,5 +1,5 @@
 /**
- * The Line Map. Five lines (disciplines), seventeen stations (projects + the ŠRSŠ flagship).
+ * The Line Map. Five lines (disciplines), eighteen stations (projects + the ŠRSŠ flagship).
  * Everything geometric lives here as plain data so tests can check it: every segment is 0/45/90
  * degrees and every station sits on each of its lines. Coordinates are in a 1400 x 680 canvas.
  *
@@ -58,8 +58,9 @@ export const STATIONS: Station[] = [
   S("alphaelectrical", ["W", "I"], 970, 294.5, { x: 970, y: 266, a: "m", v: "t" }, { W: [0, -5.5], I: [0, 5.5] }),
   S("jarofotos", ["W"], 1060, 289, { x: 1060, y: 306, a: "m", v: "b" }),
   S("stvorkolka", ["W"], 1150, 289, { x: 1150, y: 270, a: "m", v: "t" }),
-  S("titulkar", ["W"], 1240, 400, { x: 1222, y: 400, a: "e", v: "m" }),
-  S("bag-id", ["W"], 1240, 490, { x: 1222, y: 490, a: "e", v: "m" }),
+  S("alpha-clay", ["W"], 1240, 385, { x: 1222, y: 385, a: "e", v: "m" }),
+  S("titulkar", ["W"], 1240, 450, { x: 1222, y: 450, a: "e", v: "m" }),
+  S("bag-id", ["W"], 1240, 515, { x: 1222, y: 515, a: "e", v: "m" }),
   S("aquarea", ["W"], 1240, 580, { x: 1222, y: 580, a: "e", v: "m" }),
 ];
 
@@ -92,7 +93,7 @@ export const ROUTES: Record<LineId, Route> = {
     nameLabel: { x: 1222, y: 632, a: "e", v: "m" },
     nodes: [
       "autoskolago", "whatsapp-bot", "clothdyer", "astropage", "srss", "alphaelectrical", "jarofotos", "stvorkolka",
-      [1190, 289], [1240, 339], "titulkar", "bag-id", "aquarea", [1240, 632],
+      [1190, 289], [1240, 339], "alpha-clay", "titulkar", "bag-id", "aquarea", [1240, 632],
     ],
   },
   H: {
@@ -224,7 +225,7 @@ export function statusCode(enStatus: string | undefined): StatusCode {
 /** Row order for the mobile strip map. */
 export const STRIP_ORDER = [
   "ticker", "profesia-mcp", "autoskolago", "homelab", "whatsapp-bot", "clothdyer", "astropage", "robocup",
-  "mixer-controller", "bellsystem", "srss", "alphaelectrical", "jarofotos", "stvorkolka", "titulkar", "bag-id", "aquarea",
+  "mixer-controller", "bellsystem", "srss", "alphaelectrical", "jarofotos", "stvorkolka", "alpha-clay", "titulkar", "bag-id", "aquarea",
 ];
 /** Column order of the strip's vertical bars. */
 export const STRIP_COLS: LineId[] = ["A", "W", "I", "H", "S"];

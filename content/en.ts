@@ -311,6 +311,24 @@ export const en: Content = {
       status: "Live",
     },
     {
+      id: "alpha-clay",
+      title: "Alpha Electrical: clay concept",
+      kind: "Website concept",
+      group: "client",
+      period: "December 2026",
+      summary:
+        "An unused direction for the Alpha Electrical site: the first screen is a ten-second clay animation of a house being wired up, modelled, animated and rendered in Blender from a single Python script. The live site uses a different design.",
+      role: "Concept, 3D, design, build",
+      stack: ["Blender", "Python", "Astro", "ffmpeg"],
+      highlights: [
+        "Seamless 2560 × 1600 loop, with a separate 0.6 MB square cut for phones",
+        "98 for performance and 100 for accessibility in Lighthouse on mobile, animation included",
+      ],
+      links: [{ label: "Concept preview", href: "https://kiko-siska.github.io/alphaelectrical-navrhy/variants/10/" }],
+      image: "/assets/work/alpha-clay.webp",
+      status: "Concept, not used",
+    },
+    {
       id: "jarofotos",
       title: "Jarofotos",
       kind: "Client website",

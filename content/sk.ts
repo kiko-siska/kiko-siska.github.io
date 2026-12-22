@@ -306,6 +306,24 @@ export const sk: Content = {
       status: "V prevádzke",
     },
     {
+      id: "alpha-clay",
+      title: "Alpha Electrical: plastelínový koncept",
+      kind: "Koncept webu",
+      group: "client",
+      period: "December 2026",
+      summary:
+        "Nepoužitý smer pre web Alpha Electrical: úvodnú obrazovku tvorí desaťsekundová plastelínová animácia domu, do ktorého sa zapája elektrina. Vymodeloval, rozanimoval a vyrenderoval som ju v Blenderi z jediného skriptu v Pythone. Spustený web má iný dizajn.",
+      role: "Koncept, 3D, dizajn, vývoj",
+      stack: ["Blender", "Python", "Astro", "ffmpeg"],
+      highlights: [
+        "Plynulá slučka 2560 × 1600 a samostatný štvorcový výrez pre mobil s veľkosťou 0,6 MB",
+        "Lighthouse na mobile 98 za výkon a 100 za prístupnosť, aj s animáciou",
+      ],
+      links: [{ label: "Ukážka konceptu", href: "https://kiko-siska.github.io/alphaelectrical-navrhy/variants/10/" }],
+      image: "/assets/work/alpha-clay.webp",
+      status: "Koncept, nepoužitý",
+    },
+    {
       id: "jarofotos",
       title: "Jarofotos",
       kind: "Web pre klienta",
