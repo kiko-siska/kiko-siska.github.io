@@ -35,6 +35,52 @@ function ExtLinks({ links }: { links: { label: string; href: string }[] }) {
   );
 }
 
+/** The small list version of a work image (scripts/thumbs.mjs). */
+const thumb = (src: string) => asset(src.replace("/work/", "/work/thumb/"));
+
+/** A picture that opens at full size in a dialog. */
+function Zoom({ src, alt, caption, L }: { src: string; alt: string; caption?: string; L: Labels }) {
+  const dlg = useRef<HTMLDialogElement>(null);
+  return (
+    <>
+      <button type="button" className={s.zoomBtn} aria-label={`${L.enlarge}: ${alt}`} onClick={() => dlg.current?.showModal()}>
+        <img src={asset(src)} width={1440} height={900} alt={alt} />
+      </button>
+      <dialog ref={dlg} className={s.zoom} aria-label={alt} onClick={() => dlg.current?.close()}>
+        <img src={asset(src)} width={1440} height={900} alt={alt} loading="lazy" />
+        <p>
+          <span>{caption ?? alt}</span>
+          <button type="button">{L.close}</button>
+        </p>
+      </dialog>
+    </>
+  );
+}
+
+/** Large screenshot with its caption, and small ones to pick from. */
+function Gallery({ shots, note, L }: { shots: { src: string; caption: string }[]; note?: string; L: Labels }) {
+  const [i, setI] = useState(0);
+  const cur = shots[i];
+  return (
+    <figure className={s.gallery}>
+      <Zoom key={cur.src} src={cur.src} alt={cur.caption} L={L} />
+      <figcaption aria-live="polite">{cur.caption}</figcaption>
+      {shots.length > 1 && (
+        <ul className={s.thumbs} aria-label={L.screenshots}>
+          {shots.map((x, n) => (
+            <li key={x.src}>
+              <button type="button" aria-label={x.caption} aria-pressed={n === i} onClick={() => setI(n)}>
+                <img src={thumb(x.src)} width={320} height={200} alt="" />
+              </button>
+            </li>
+          ))}
+        </ul>
+      )}
+      {note && <p className={s.small}>{note}</p>}
+    </figure>
+  );
+}
+
 /* ---------- CH1: About, the programme that is on now ---------- */
 
 export function AboutPanel({ go }: { go: (hash: string) => void }) {
@@ -153,8 +199,9 @@ export function SrssPanel() {
             ))}
           </div>
           <div role="tabpanel" id="v5-part-panel" aria-labelledby={`v5-part-tab-${part}`} className={s.partBody} key={`${lang}-${part}`}>
+            <p className={s.partSummary}>{p.summary}</p>
+            <Gallery shots={p.shots} note={p.shots[0].src.endsWith("srss-web.webp") ? undefined : f.shotsNote} L={L} />
             <div className={s.partText}>
-              <p className={s.partSummary}>{p.summary}</p>
               <ul className={s.ticks}>
                 {p.points.map((pt) => (
                   <li key={pt}>{pt}</li>
@@ -162,11 +209,6 @@ export function SrssPanel() {
               </ul>
               {p.link && <ExtLinks links={[p.link]} />}
             </div>
-            {p.image && (
-              <figure className={s.shot}>
-                <img src={asset(p.image)} width={1440} height={900} alt={p.title} />
-              </figure>
-            )}
           </div>
         </div>
       </div>
@@ -227,7 +269,8 @@ function Detail({ p, L, chNo, onClose, sheet }: { p: Project; L: Labels; chNo: n
       </div>
       {p.image && (
         <figure className={s.detailShot}>
-          <img src={asset(p.image)} width={1440} height={900} alt={p.title} />
+          <Zoom key={p.image} src={p.image} alt={p.title} caption={p.imageCaption} L={L} />
+          {p.imageCaption && <figcaption>{p.imageCaption}</figcaption>}
         </figure>
       )}
       <div className={s.detailBody}>
@@ -310,9 +353,9 @@ export function GuidePanel({
       <div className={s.guideList} {...(isMobile && open ? { inert: true } : {})}>
         <h2 className={s.h2}>{group === "client" ? t.ui.clientWork : t.ui.selectedWork}</h2>
         <div className={s.epgHead} aria-hidden="true">
-          <span>{L.colWhen}</span>
+          <span />
           <span>{L.colTitle}</span>
-          <span>{L.colKind}</span>
+          <span>{L.colWhen}</span>
         </div>
         <ol className={s.epg} ref={listRef} onKeyDown={onListKey}>
           {list.map((p) => (
@@ -327,6 +370,7 @@ export function GuidePanel({
                   go(`${slug}/${p.id}`);
                 }}
               >
+                {p.image && <img className={s.rowPic} src={thumb(p.image)} width={320} height={200} alt="" loading="lazy" />}
                 <span className={s.rowWhen}>{p.period}</span>
                 <span className={s.rowTitle}>{p.title}</span>
                 <span className={s.rowKind}>{p.kind}</span>

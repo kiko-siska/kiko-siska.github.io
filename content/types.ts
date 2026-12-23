@@ -15,6 +15,8 @@ export type Project = {
   links: Link[];
   /** public/ path, pass through asset() */
   image?: string;
+  /** says what the picture shows, e.g. that it is a render or uses sample data */
+  imageCaption?: string;
   /** e.g. "Live", "Pilot", "In development", "Concept" */
   status?: string;
   note?: string;
@@ -65,7 +67,9 @@ export type Content = {
     role: string;
     period: string;
     intro: string;
-    parts: { title: string; summary: string; points: string[]; link?: Link; image?: string }[];
+    parts: { title: string; summary: string; points: string[]; link?: Link; image?: string; /** gallery; the first one is also `image` */ shots: { src: string; caption: string }[] }[];
+    /** said once under the gallery: the people in the screenshots are not real */
+    shotsNote: string;
     infrastructure: string;
     stack: string[];
     facts: { label: string; value: string }[];

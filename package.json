@@ -8,7 +8,8 @@
     "start": "next start",
     "test": "vitest run",
     "images": "node scripts/images.mjs",
-    "screenshots": "node scripts/screenshots.mjs"
+    "screenshots": "node scripts/screenshots.mjs",
+    "thumbs": "node scripts/thumbs.mjs"
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",

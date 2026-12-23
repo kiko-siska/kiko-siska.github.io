@@ -882,9 +882,6 @@
   .v2-buses {
     grid-template-columns: 7fr 5fr;
   }
-  .v2-bus2 {
-    grid-column: 1 / 2;
-  }
 }
 .v2-bus {
   display: flex;

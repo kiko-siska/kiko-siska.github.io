@@ -1,3 +1,12 @@
+# Handoff, 23 December 2026
+
+- **ŠRSŠ has four systems now** (assemblies and voting, conference control, member administration, website), each with a captioned gallery (`flagship.parts[].shots`). Pictures show the real app, run locally with invented people.
+- **Every project has a picture**, in the list and in the detail, and it opens at full size. New: WhatsApp bot, profesia-mcp, homelab (sample data), AstroPage (demo mode), bell controller and RoboCup rev F (KiCad renders).
+- **Links:** added bagid.sk, nfejes.me/titulkar and nfejes.me/ticker. Removed the GitHub links to AstroPage and clustering-playground because both repos are private now (404). Put them back if the repos go public.
+- **Status:** WhatsApp bot, BAG ID and Titulkár are now "Live".
+
+---
+
 # Handoff, 12 December 2026
 
 ## State

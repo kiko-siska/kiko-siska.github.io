@@ -24,8 +24,10 @@ type L = {
   headAlt: string;
   colWhen: string;
   colTitle: string;
-  colKind: string;
   backToList: string;
+  enlarge: string;
+  close: string;
+  screenshots: string;
   openProgramme: string;
   programmes: (n: number) => string;
   sites: (n: number) => string;
@@ -68,8 +70,10 @@ export const labels: Record<Lang, L> = {
     headAlt: "Kristián Šiška",
     colWhen: "When",
     colTitle: "Programme",
-    colKind: "Genre",
     backToList: "Back to the list",
+    enlarge: "Enlarge the picture",
+    close: "Close",
+    screenshots: "Screenshots",
     openProgramme: "Open",
     programmes: (n) => `${n} projects`,
     sites: (n) => `${n} websites`,
@@ -110,8 +114,10 @@ export const labels: Record<Lang, L> = {
     headAlt: "Kristián Šiška",
     colWhen: "Kedy",
     colTitle: "Program",
-    colKind: "Žáner",
     backToList: "Späť na zoznam",
+    enlarge: "Zväčšiť obrázok",
+    close: "Zavrieť",
+    screenshots: "Snímky obrazovky",
     openProgramme: "Otvoriť",
     programmes: (n) => `${n} projektov`,
     sites: (n) => `${n} weby`,

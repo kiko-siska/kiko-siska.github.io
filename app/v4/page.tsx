@@ -168,7 +168,7 @@ function About({ t, L }: { t: Content; L: Labels }) {
 function Flagship({ t, L }: { t: Content; L: Labels }) {
   const f = t.flagship;
   const diagram = useRef<HTMLDivElement>(null);
-  const partRefs = [useRef<HTMLDivElement>(null), useRef<HTMLDivElement>(null), useRef<HTMLDivElement>(null)];
+  const partRefs = [useRef<HTMLDivElement>(null), useRef<HTMLDivElement>(null), useRef<HTMLDivElement>(null), useRef<HTMLDivElement>(null)];
   const infra = useRef<HTMLDivElement>(null);
   const half = Math.ceil(f.stack.length / 2);
   const left = f.stack.slice(0, half);

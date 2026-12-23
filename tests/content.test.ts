@@ -1,3 +1,4 @@
+import { existsSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { en } from "@/content/en";
 import { sk } from "@/content/sk";
@@ -24,6 +25,12 @@ describe("content", () => {
   it("never includes a phone number", () => {
     const all = JSON.stringify({ en, sk });
     expect(all).not.toMatch(/\+421/);
+  });
+  it("shows a picture with a thumbnail for every project and every ŠRSŠ system", () => {
+    const srcs = [...en.projects.map((p) => p.image ?? `missing: ${p.id}`), ...en.flagship.parts.flatMap((p) => p.shots.map((x) => x.src))];
+    const missing = srcs.flatMap((x) => [x, x.replace("/work/", "/work/thumb/")]).filter((x) => !existsSync(`public${x}`));
+    expect(missing).toEqual([]);
+    expect(sk.projects.map((p) => p.image)).toEqual(en.projects.map((p) => p.image));
   });
   it("has no empty strings", () => {
     const empties: string[] = [];

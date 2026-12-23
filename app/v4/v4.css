@@ -337,7 +337,7 @@
 
 .v4-blocks { position: relative; display: grid; gap: 2.2rem; padding-bottom: 0.5rem; }
 @media (min-width: 1000px) {
-  .v4-blocks { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 5rem; }
+  .v4-blocks { grid-template-columns: repeat(4, minmax(0, 1fr)); row-gap: 5rem; }
   .v4-infra { grid-column: 1 / -1; }
 }
 .v4-block, .v4-infra {

@@ -33,6 +33,9 @@ Small design-specific labels, such as "CH 01" or "Fact box", live in `app/vN/lab
 **Images:**
 - `npm run images` recreates the portrait crops from `assets/kristian-portrait.jpg`.
 - `npm run screenshots` captures the live project sites again into `public/assets/work/`.
+- `npm run thumbs` recreates the small list pictures in `public/assets/work/thumb/`. Run it after adding or changing any work image (`npm test` fails if one is missing).
+- The `srss-*` images from inside the platform come from a **local copy with invented people** (`app.cli seed-demo` in SRSS-voting plus sample data). Never take them from the live site.
+- `imageCaption` says what a picture is when it is a render or uses sample data.
 - Always reference images through `asset("/assets/...")` from `lib/asset.ts`, so paths keep working under the GitHub Pages base path.
 
 ## Structure

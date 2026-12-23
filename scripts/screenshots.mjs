@@ -6,7 +6,8 @@ const out = "public/assets/work";
 mkdirSync(out, { recursive: true });
 const sites = {
   "srss-web": "https://studentskaradass.eu",
-  "srss-platform": "https://platforma.studentskaradass.eu", // landing/login only, no member data
+  // The other srss-* images show the platform from the inside. They come from a local copy with invented people
+  // (SRSS-voting: `app.cli seed-demo`), never from the live site, so they are not captured here.
   alphaelectrical: "https://alphaelectrical.sk",
   jarofotos: "https://jarofotos.sk",
   stvorkolka: "https://kiko-siska.github.io/stvorkolka-senec/",
