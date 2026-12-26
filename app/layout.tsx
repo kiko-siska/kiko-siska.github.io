@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { LangProvider } from "@/lib/lang";
 import { en } from "@/content/en";
+import { Analytics } from "@/components/analytics";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -14,6 +15,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en">
       <body>
         <LangProvider>{children}</LangProvider>
+        <Analytics />
       </body>
     </html>
   );
