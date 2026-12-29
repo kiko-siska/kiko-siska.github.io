@@ -28,6 +28,8 @@ npx serve out      # preview the static build
 ## Edit content
 All text lives in **`content/en.ts`** and **`content/sk.ts`**, typed by `content/types.ts`. Change a fact in both files and all three versions update. `npm test` fails if the two languages get out of sync (missing keys or a different number of items).
 
+**Language in a link:** `?lang=sk` or `?lang=en` before the `#` forces the language, e.g. `/?lang=sk#work/spevnik`. Without it the site uses the visitor's last choice, then the browser language, then English.
+
 Small design-specific labels, such as "CH 01" or "Fact box", live in `app/vN/labels.ts`.
 
 **Images:**
