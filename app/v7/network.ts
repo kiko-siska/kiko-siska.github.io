@@ -1,5 +1,5 @@
 /**
- * The Line Map. Five lines (disciplines), eighteen stations (projects + the ŠRSŠ flagship).
+ * The Line Map. Five lines (disciplines), nineteen stations (projects + the ŠRSŠ flagship).
  * Everything geometric lives here as plain data so tests can check it: every segment is 0/45/90
  * degrees and every station sits on each of its lines. Coordinates are in a 1400 x 680 canvas.
  *
@@ -44,6 +44,7 @@ const S = (id: string, lines: LineId[], x: number, y: number, label: Label, off?
 export const STATIONS: Station[] = [
   S("ticker", ["A", "I"], 130, 140, { x: 148, y: 152, a: "s", v: "b" }),
   S("profesia-mcp", ["A"], 250, 140, { x: 250, y: 122, a: "m", v: "t" }),
+  S("spevnik", ["W"], 170, 289, { x: 170, y: 306, a: "m", v: "b" }),
   S("autoskolago", ["W", "I"], 320, 294.5, { x: 330, y: 318, a: "e", v: "b" }, { W: [0, -5.5], I: [0, 5.5] }),
   S("whatsapp-bot", ["A", "W"], 480, 283.5, { x: 470, y: 262, a: "s", v: "t" }, { A: [0, -5.5], W: [0, 5.5] }),
   S("clothdyer", ["A", "W"], 590, 283.5, { x: 590, y: 306, a: "m", v: "b" }, { A: [0, -5.5], W: [0, 5.5] }),
@@ -92,7 +93,7 @@ export const ROUTES: Record<LineId, Route> = {
     badge: [1240, 632],
     nameLabel: { x: 1222, y: 632, a: "e", v: "m" },
     nodes: [
-      "autoskolago", "whatsapp-bot", "clothdyer", "astropage", "srss", "alphaelectrical", "jarofotos", "stvorkolka",
+      "spevnik", "autoskolago", "whatsapp-bot", "clothdyer", "astropage", "srss", "alphaelectrical", "jarofotos", "stvorkolka",
       [1190, 289], [1240, 339], "alpha-clay", "titulkar", "bag-id", "aquarea", [1240, 632],
     ],
   },
@@ -224,7 +225,7 @@ export function statusCode(enStatus: string | undefined): StatusCode {
 
 /** Row order for the mobile strip map. */
 export const STRIP_ORDER = [
-  "ticker", "profesia-mcp", "autoskolago", "homelab", "whatsapp-bot", "clothdyer", "astropage", "robocup",
+  "ticker", "profesia-mcp", "spevnik", "autoskolago", "homelab", "whatsapp-bot", "clothdyer", "astropage", "robocup",
   "mixer-controller", "bellsystem", "srss", "alphaelectrical", "jarofotos", "stvorkolka", "alpha-clay", "titulkar", "bag-id", "aquarea",
 ];
 /** Column order of the strip's vertical bars. */

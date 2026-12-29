@@ -34,6 +34,7 @@ export const CHIPS: Chip[] = [
   { id: "clothdyer", ref: "U3", mark: "CLOTHDYER", x: 150, y: 58, w: 15, h: 10, pkg: "soic", net: [J1, [30, 40], [30, 76], [136, 76], [136, 58], [142.5, 58]] },
   { id: "astropage", ref: "U7", mark: "ASTROPAGE", x: 70, y: 18, w: 14, h: 14, pkg: "qfp", net: [J1, [22, 40], [22, 32], [58, 32], [58, 18], [63, 18]] },
   { id: "bellsystem", ref: "U11", mark: "BELL-CTRL", x: 48, y: 64, w: 16, h: 10, pkg: "soic", net: [J1, [30, 40], [30, 64], [40, 64]] },
+  { id: "spevnik", ref: "U12", mark: "SPEVNÍK", x: 167, y: 46, w: 15, h: 9, pkg: "tssop", net: [J1, [30, 40], [30, 76], [167, 76], [167, 52]] },
 ];
 
 /** The camera module carrying the portrait. */
